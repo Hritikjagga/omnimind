@@ -1,0 +1,6 @@
+{
+  "name": "OmniMind AI",
+  "description": "A high-performance AI assistant specialized in Customer Success (CSM), Diagnosis (Technical & Medical), and Education. Powered by deep learning data.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["CSM", "Medical Diagnosis", "Technical Diagnosis", "AI Education"]
+}
